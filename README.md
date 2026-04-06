@@ -45,3 +45,4 @@ Open [http://localhost:3000](http://localhost:3000).
 - Background job queues
 - Contract extraction
 - Cross-document search or embeddings
+
